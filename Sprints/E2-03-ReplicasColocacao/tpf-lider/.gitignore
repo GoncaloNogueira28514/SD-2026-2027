@@ -1,0 +1,22 @@
+# Build e IDE
+target/
+.idea/
+.vscode/
+*.iml
+
+# Segredos: nunca vão para o repositório
+bot.properties
+.env
+master.key
+
+# Dados do líder, gerados em execução
+registos.log
+eventos-lider.txt
+selados/
+.selagem.tmp
+
+# Dados do líder desde o E2-03
+catalogo.txt
+.catalogo.tmp
+replicas.txt
+.replicas.tmp
