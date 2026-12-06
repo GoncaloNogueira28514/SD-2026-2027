@@ -1,0 +1,9 @@
+# Build e IDE
+target/
+.idea/
+.vscode/
+*.iml
+
+# Dados de cada réplica, gerados em execução (inclui a chave privada Ed25519)
+dados-*/
+eventos-*.txt
